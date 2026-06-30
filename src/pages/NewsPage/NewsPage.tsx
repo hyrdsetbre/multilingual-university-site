@@ -169,13 +169,15 @@ export default function NewsPage() {
                     >
                       <CardContent className="p-0">
                         <div className="flex flex-col sm:flex-row">
-                          <div className="sm:w-56 shrink-0">
-                            <Image
-                              src={item.coverImage}
-                              alt={item.title}
-                              className="w-full h-40 sm:h-full object-cover"
-                            />
-                          </div>
+                          {item.coverImage && (
+                            <div className="sm:w-56 shrink-0">
+                              <Image
+                                src={item.coverImage}
+                                alt={item.title}
+                                className="w-full h-40 sm:h-full object-cover"
+                              />
+                            </div>
+                          )}
                           <div className="flex-1 min-w-0 p-5 flex flex-col justify-between">
                             <div>
                               <div className="flex items-center gap-2 mb-2">

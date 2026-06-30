@@ -58,18 +58,20 @@ function NewsSection() {
                 to={`/news/${item.id}`}
                 className="group block rounded-xl border border-border/60 bg-card hover:shadow-md transition-shadow duration-300 overflow-hidden"
               >
-                <div className="relative aspect-[16/10] overflow-hidden">
-                  <Image
-                    src={item.coverImage}
-                    alt={item.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute top-3 left-3">
-                    <Badge variant="default" className="text-xs">
-                      {t(CATEGORY_KEY_MAP[item.category] ?? 'news.categorySchool')}
-                    </Badge>
+                {item.coverImage && (
+                  <div className="relative aspect-[16/10] overflow-hidden">
+                    <Image
+                      src={item.coverImage}
+                      alt={item.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <div className="absolute top-3 left-3">
+                      <Badge variant="default" className="text-xs">
+                        {t(CATEGORY_KEY_MAP[item.category] ?? 'news.categorySchool')}
+                      </Badge>
+                    </div>
                   </div>
-                </div>
+                )}
 
                 <div className="p-4 space-y-2.5">
                   <h3 className="text-sm font-semibold text-foreground line-clamp-2 leading-snug group-hover:text-primary transition-colors">
