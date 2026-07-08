@@ -169,7 +169,7 @@ export default function NewsPage() {
                     >
                       <CardContent className="p-0">
                         <div className="flex flex-col sm:flex-row">
-                          {item.coverImage && (
+                          {item.coverImage && item.coverImage !== '' && (
                             <div className="sm:w-56 shrink-0">
                               <Image
                                 src={item.coverImage}

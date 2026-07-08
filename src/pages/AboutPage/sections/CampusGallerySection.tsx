@@ -101,13 +101,13 @@ export default function CampusGallerySection() {
               >
                 <Image
                   src={img.imageUrl}
-                  alt={img.title}
+                  alt={img.caption}
                   className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 {/* 悬停遮罩 */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
                   <span className="text-white text-sm font-medium">
-                    {img.title}
+                    {img.caption}
                   </span>
                 </div>
               </motion.div>
@@ -131,7 +131,7 @@ export default function CampusGallerySection() {
         >
           <DialogContent className="max-w-[90vw] max-h-[90vh] p-0 bg-black/95 border-none">
             <DialogTitle className="sr-only">
-              {currentImage?.title ?? t('about.galleryTitle')}
+              {currentImage?.caption ?? t('about.galleryTitle')}
             </DialogTitle>
 
             {/* 关闭按钮 */}
@@ -150,7 +150,7 @@ export default function CampusGallerySection() {
               <div className="flex items-center justify-center w-full h-full min-h-[50vh] p-4">
                 <Image
                   src={currentImage.imageUrl}
-                  alt={currentImage.title}
+                  alt={currentImage.caption}
                   className="max-w-full max-h-[80vh] object-contain rounded-lg"
                 />
               </div>
@@ -160,7 +160,7 @@ export default function CampusGallerySection() {
             {currentImage && (
               <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/60 backdrop-blur-sm rounded-full px-6 py-2">
                 <span className="text-white text-sm font-medium">
-                  {currentImage.title}
+                  {currentImage.caption}
                 </span>
               </div>
             )}

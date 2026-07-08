@@ -69,7 +69,7 @@ export default function NewsListSection({ selectedCategory }: NewsListSectionPro
             <Card className="overflow-hidden hover:shadow-md transition-shadow duration-300">
               <CardContent className="p-0">
                 <div className="flex flex-col sm:flex-row">
-                  {news.coverImage && (
+                  {news.coverImage && news.coverImage !== '' && (
                     <div className="sm:w-56 shrink-0 overflow-hidden">
                       <Image
                         src={news.coverImage}

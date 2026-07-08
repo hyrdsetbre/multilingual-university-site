@@ -1,0 +1,15 @@
+# CMSC University Website
+# robots.txt - Search engine crawler configuration
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private paths (if any)
+Disallow: /admin/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://cmsc.edu.kg/sitemap.xml
+
+# Additional sitemap for pages.dev domain (backup)
+# Sitemap: https://multilingual-university-site-1uy.pages.dev/sitemap.xml

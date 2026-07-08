@@ -58,7 +58,7 @@ function NewsSection() {
                 to={`/news/${item.id}`}
                 className="group block rounded-xl border border-border/60 bg-card hover:shadow-md transition-shadow duration-300 overflow-hidden"
               >
-                {item.coverImage && (
+                {item.coverImage && item.coverImage !== '' && (
                   <div className="relative aspect-[16/10] overflow-hidden">
                     <Image
                       src={item.coverImage}

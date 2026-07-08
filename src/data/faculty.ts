@@ -159,7 +159,7 @@ const FACULTY_ZH: IFaculty[] = [
     title: '讲师',
     department: '护理学系',
     departmentId: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
     bio: 'Omar al Jaber 讲师，护理学专业教师。专注于社区护理与老年护理研究，拥有丰富的临床护理经验。',
     researchArea: ['社区护理', '老年护理', '康复护理'],
     achievements: [
@@ -193,7 +193,7 @@ const FACULTY_ZH: IFaculty[] = [
     title: '教授',
     department: '公共卫生系',
     departmentId: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
     bio: 'Yousef el Amin 教授，环境卫生学专家。在环境与健康关系研究领域有深厚学术积累。',
     researchArea: ['环境卫生学', '职业卫生', '健康风险评估'],
     achievements: [
@@ -210,7 +210,7 @@ const FACULTY_ZH: IFaculty[] = [
     title: '讲师',
     department: '医学技术系',
     departmentId: '6',
-    imageUrl: 'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80',
     bio: 'Hana al Khalil 讲师，医学影像技术专家。专注于医学影像诊断技术与影像设备研究。',
     researchArea: ['医学影像技术', '放射诊断', '医学图像处理'],
     achievements: [
@@ -367,7 +367,7 @@ const FACULTY_EN: IFaculty[] = [
     title: 'Lecturer',
     department: 'Nursing',
     departmentId: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
     bio: 'Lecturer Omar al Jaber, nursing faculty. Focusing on community nursing and geriatric nursing research, with extensive clinical nursing experience.',
     researchArea: ['Community Nursing', 'Geriatric Nursing', 'Rehabilitation Nursing'],
     achievements: [
@@ -401,7 +401,7 @@ const FACULTY_EN: IFaculty[] = [
     title: 'Professor',
     department: 'Public Health',
     departmentId: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
     bio: 'Professor Yousef el Amin, environmental health expert. With deep academic accumulation in environment and health relationship research.',
     researchArea: ['Environmental Health', 'Occupational Health', 'Health Risk Assessment'],
     achievements: [
@@ -418,7 +418,7 @@ const FACULTY_EN: IFaculty[] = [
     title: 'Lecturer',
     department: 'Medical Technology',
     departmentId: '6',
-    imageUrl: 'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80',
     bio: 'Lecturer Hana al Khalil, medical imaging technology specialist. Focusing on medical imaging diagnostic technology and imaging equipment research.',
     researchArea: ['Medical Imaging Technology', 'Radiology', 'Medical Image Processing'],
     achievements: [
@@ -575,7 +575,7 @@ const FACULTY_KY: IFaculty[] = [
     title: 'Окутуучу',
     department: 'Сестрачылык',
     departmentId: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
     bio: 'Окутуучу Омар аль Жабер, сестрачылык кафедрасы мугалими. Жаңы сестрачылык жана жаштардын сестрачылыгына багытталган, кең клиникалык сестрачылык тажрыйбасы бар.',
     researchArea: ['Жаңы сестрачылык', 'Жаштар сестрачылыгы', 'Калпына келтирүү сестрачылыгы'],
     achievements: [
@@ -609,7 +609,7 @@ const FACULTY_KY: IFaculty[] = [
     title: 'Профессор',
     department: 'Жалпы ден-соолук',
     departmentId: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
     bio: 'Профессор Юсеф эль Амин, экологиялык ден-соолук адисти. Экология жана ден-соолук байланышын изилдөө тармагында терең академиялык тажрыйбасы бар.',
     researchArea: ['Экологиялык ден-соолук', 'Кесиптик ден-соолук', 'Ден-соолук рискин баалоо'],
     achievements: [
@@ -783,7 +783,7 @@ const FACULTY_RU: IFaculty[] = [
     title: 'Преподаватель',
     department: 'Сестринское дело',
     departmentId: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
     bio: 'Преподаватель Омар аль Жабер, преподаватель кафедры сестринского дела. Специализируется на общественном сестринском деле и гериатрическом сестринском деле.',
     researchArea: ['Общественное сестринское дело', 'Гериатрическое сестринское дело', 'Реабилитационное сестринское дело'],
     achievements: [
@@ -817,7 +817,7 @@ const FACULTY_RU: IFaculty[] = [
     title: 'Профессор',
     department: 'Общественное здоровье',
     departmentId: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
     bio: 'Профессор Юсеф эль Амин, специалист по гигиене окружающей среды. Глубокие академические знания в исследованиях связи окружающей среды и здоровья.',
     researchArea: ['Гигиена окружающей среды', 'Профессиональная гигиена', 'Оценка рисков для здоровья'],
     achievements: [

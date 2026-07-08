@@ -186,7 +186,7 @@ const CAMPUS_ACTIVITIES_EN: ICampusActivity[] = [
     title: 'Clinical Skills Competition',
     description: 'An important competition testing medical students\' clinical practice abilities, with students from all departments competing.',
     imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
-    category: 'Academic Competition',
+    category: 'Academic Competitions',
     date: 'Every November'
   },
   {
@@ -202,7 +202,7 @@ const CAMPUS_ACTIVITIES_EN: ICampusActivity[] = [
     title: 'Welcome Gala',
     description: 'A cultural evening welcoming new students, showcasing student talents and creating a warm and harmonious campus atmosphere.',
     imageUrl: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80',
-    category: 'Cultural Events',
+    category: 'Arts & Culture',
     date: 'Every September'
   }
 ];
@@ -306,7 +306,7 @@ const CAMPUS_ACTIVITIES_KY: ICampusActivity[] = [
     title: 'Жазгы спорт жарышы',
     description: 'Жыл сайын өткөрүлүүчү жазгы спорт жарышы, атлетика, топтуу спорт жана башка түрлөр камтылган.',
     imageUrl: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
-    category: 'Спорт иш-чаралары',
+    category: 'Спорттук иш-чаралар',
     date: 'Ар бир апрель'
   },
   {
@@ -442,7 +442,7 @@ const CAMPUS_ACTIVITIES_RU: ICampusActivity[] = [
     title: 'Конкурс клинических навыков',
     description: 'Важный конкурс, проверяющий клинические практические навыки студентов-медиков, с участием студентов всех факультетов.',
     imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
-    category: 'Академический конкурс',
+    category: 'Академические конкурсы',
     date: 'Каждый ноябрь'
   },
   {
@@ -450,7 +450,7 @@ const CAMPUS_ACTIVITIES_RU: ICampusActivity[] = [
     title: 'Волонтёрские акции',
     description: 'Студенты-волонтёры выезжают в общины и сёла для проведения бесплатных приёмов, санитарно-просветительской работы и других волонтёрских акций.',
     imageUrl: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=80',
-    category: 'Волонтёрство',
+    category: 'Волонтёрская деятельность',
     date: 'Круглый год'
   },
   {
@@ -458,7 +458,7 @@ const CAMPUS_ACTIVITIES_RU: ICampusActivity[] = [
     title: 'Торжественный вечер встречи первокурсников',
     description: 'Культурный вечер в честь новых студентов, демонстрирующий таланты и создающий тёплую гармоничную атмосферу кампуса.',
     imageUrl: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80',
-    category: 'Культурные мероприятия',
+    category: 'Творческие мероприятия',
     date: 'Каждый сентябрь'
   }
 ];

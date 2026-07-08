@@ -1,47 +1,52 @@
 import { useState, memo, useMemo } from 'react'
 import { motion } from 'framer-motion'
-import { Calendar, ArrowRight } from 'lucide-react'
+import { Calendar, ArrowRight, X } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Image } from '@/components/ui/image'
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog'
 import { useActivities } from '@/data/campus'
 import { useTranslation } from '@/i18n/I18nContext'
 
 const CATEGORY_KEY_MAP: Record<string, string> = {
-  '科技竞赛': 'tech',
-  'Tech Competition': 'tech',
-  'Техникалык жарыш': 'tech',
-  'Техническое соревнование': 'tech',
-  '体育赛事': 'sports',
-  'Sports Event': 'sports',
-  'Спорт чарасы': 'sports',
-  'Спортивное мероприятие': 'sports',
-  '编程竞赛': 'coding',
-  'Coding Competition': 'coding',
-  'Программалоо жарышы': 'coding',
-  'Соревнование по программированию': 'coding',
-  '学术讲座': 'lecture',
-  'Academic Lecture': 'lecture',
-  'Академиялык лекция': 'lecture',
-  'Академическая лекция': 'lecture',
-  '技术实践': 'practice',
-  'Technical Practice': 'practice',
-  'Техникалык практика': 'practice',
-  'Техническая практика': 'practice',
-  '安全竞赛': 'security',
-  'Security Competition': 'security',
-  'Безопсуздук жарышы': 'security',
-  'Соревнование по безопасности': 'security',
+  // 中文
+  '传统活动': 'traditional',
+  '文化活动': 'cultural',
+  '体育活动': 'sports',
+  '学术竞赛': 'academic',
+  '志愿服务': 'volunteer',
+  '文艺活动': 'arts',
+  // 英文
+  'Traditional Events': 'traditional',
+  'Cultural Events': 'cultural',
+  'Sports Events': 'sports',
+  'Academic Competitions': 'academic',
+  'Volunteer Service': 'volunteer',
+  'Arts & Culture': 'arts',
+  // 吉尔吉斯语
+  'Дастурдук иш-чаралар': 'traditional',
+  'Маданият иш-чаралары': 'cultural',
+  'Спорттук иш-чаралар': 'sports',
+  'Академиялык байкоо': 'academic',
+  'Волонтердик иш': 'volunteer',
+  'Сәндиктүү иш-чаралар': 'arts',
+  // 俄语
+  'Традиционные мероприятия': 'traditional',
+  'Культурные мероприятия': 'cultural',
+  'Спортивные мероприятия': 'sports',
+  'Академические конкурсы': 'academic',
+  'Волонтёрская деятельность': 'volunteer',
+  'Творческие мероприятия': 'arts',
 }
 
 const CATEGORY_TRANSLATION_KEYS: Record<string, string> = {
-  tech: 'campus.categoryTech',
+  traditional: 'campus.categoryTraditional',
+  cultural: 'campus.categoryCultural',
   sports: 'campus.categorySports',
-  coding: 'campus.categoryCoding',
-  lecture: 'campus.categoryLecture',
-  practice: 'campus.categoryPractice',
-  security: 'campus.categorySecurity',
+  academic: 'campus.categoryAcademic',
+  volunteer: 'campus.categoryVolunteer',
+  arts: 'campus.categoryArts',
 }
 
 const cardVariants = {
@@ -61,16 +66,17 @@ export default memo(function ActivitiesSection() {
   const { t } = useTranslation()
   const activities = useActivities()
   const [activeCategory, setActiveCategory] = useState<string>('all')
+  const [selectedActivity, setSelectedActivity] = useState<any>(null)
 
   const categories = useMemo(
     () => [
       { value: 'all', label: t('common.all') },
-      { value: 'tech', label: t('campus.categoryTech') },
+      { value: 'traditional', label: t('campus.categoryTraditional') },
+      { value: 'cultural', label: t('campus.categoryCultural') },
       { value: 'sports', label: t('campus.categorySports') },
-      { value: 'coding', label: t('campus.categoryCoding') },
-      { value: 'lecture', label: t('campus.categoryLecture') },
-      { value: 'practice', label: t('campus.categoryPractice') },
-      { value: 'security', label: t('campus.categorySecurity') },
+      { value: 'academic', label: t('campus.categoryAcademic') },
+      { value: 'volunteer', label: t('campus.categoryVolunteer') },
+      { value: 'arts', label: t('campus.categoryArts') },
     ],
     [t],
   )
@@ -84,8 +90,8 @@ export default memo(function ActivitiesSection() {
   }, [activities, activeCategory])
 
   const getCategoryLabel = (category: string) => {
-    const catKey = CATEGORY_KEY_MAP[category] || 'tech'
-    return t(CATEGORY_TRANSLATION_KEYS[catKey] ?? 'campus.categoryTech')
+    const catKey = CATEGORY_KEY_MAP[category] || 'traditional'
+    return t(CATEGORY_TRANSLATION_KEYS[catKey] ?? 'campus.categoryTraditional')
   }
 
   return (
@@ -167,6 +173,7 @@ export default memo(function ActivitiesSection() {
                       variant="ghost"
                       size="sm"
                       className="mt-4 self-start text-primary hover:text-primary group/btn"
+                      onClick={() => setSelectedActivity(activity)}
                     >
                       {t('common.learnMore')}
                       <ArrowRight className="size-3.5 ml-1 transition-transform group-hover/btn:translate-x-0.5" />
@@ -178,6 +185,39 @@ export default memo(function ActivitiesSection() {
           </div>
         )}
       </div>
+
+      {/* 活动详情对话框 */}
+      <Dialog open={!!selectedActivity} onOpenChange={(open) => !open && setSelectedActivity(null)}>
+        <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
+          {selectedActivity && (
+            <>
+              <DialogHeader>
+                <DialogTitle className="text-xl">{selectedActivity.title}</DialogTitle>
+                <DialogDescription className="flex items-center gap-2 text-sm text-muted-foreground">
+                  <Calendar className="size-4" />
+                  {selectedActivity.date}
+                  <span className="mx-2">•</span>
+                  <Badge variant="secondary" className="text-xs">
+                    {getCategoryLabel(selectedActivity.category)}
+                  </Badge>
+                </DialogDescription>
+              </DialogHeader>
+              <div className="mt-4">
+                <div className="relative aspect-video rounded-lg overflow-hidden mb-4">
+                  <Image
+                    src={selectedActivity.imageUrl}
+                    alt={selectedActivity.title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <p className="text-foreground leading-relaxed">
+                  {selectedActivity.description}
+                </p>
+              </div>
+            </>
+          )}
+        </DialogContent>
+      </Dialog>
     </section>
   )
 })

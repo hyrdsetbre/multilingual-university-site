@@ -265,6 +265,15 @@ export const translations = {
     'campus.accommodationTitle': '住宿餐饮',
     'campus.accommodationDesc': '舒适的生活环境，让你感受家的温暖',
 
+    // 分类
+    'campus.categoryTraditional': '传统活动',
+    'campus.categoryCultural': '文化活动',
+    'campus.categorySports': '体育活动',
+    'campus.categoryAcademic': '学术竞赛',
+    'campus.categoryVolunteer': '志愿服务',
+    'campus.categoryArts': '文艺活动',
+    'campus.noActivities': '暂无活动',
+
     // ── 新闻动态 ──
     'news.pageTitle': '新闻动态',
     'news.pageDesc': '了解 CMSC 最新资讯、学术讲座与重要活动',
@@ -602,6 +611,15 @@ export const translations = {
     'campus.facilitiesDesc': 'Жогорку деңгээлдеги жабдуулар, окуу жана жашоо үчүн ар тараптуу колдоо',
     'campus.accommodationTitle': 'Жатакана жана тамактануу',
     'campus.accommodationDesc': 'Ыңгайлуу жашоо чөйрөсү, үй жылуулугун сездирет',
+
+    // Категориялар
+    'campus.categoryTraditional': 'Дастурдук иш-чаралар',
+    'campus.categoryCultural': 'Маданият иш-чаралары',
+    'campus.categorySports': 'Спорттук иш-чаралар',
+    'campus.categoryAcademic': 'Академиялык байкоо',
+    'campus.categoryVolunteer': 'Волонтердик иш',
+    'campus.categoryArts': 'Сәндиктүү иш-чаралар',
+    'campus.noActivities': 'Иш-чаралар жок',
 
     // ── Жаңылыктар ──
     'news.pageTitle': 'Жаңылыктар',
@@ -941,6 +959,15 @@ export const translations = {
     'campus.accommodationTitle': 'Проживание и питание',
     'campus.accommodationDesc': 'Комфортная среда проживания, где вы почувствуете себя как дома',
 
+    // Категории
+    'campus.categoryTraditional': 'Традиционные мероприятия',
+    'campus.categoryCultural': 'Культурные мероприятия',
+    'campus.categorySports': 'Спортивные мероприятия',
+    'campus.categoryAcademic': 'Академические конкурсы',
+    'campus.categoryVolunteer': 'Волонтёрская деятельность',
+    'campus.categoryArts': 'Творческие мероприятия',
+    'campus.noActivities': 'Нет мероприятий',
+
     // ── Новости ──
     'news.pageTitle': 'Новости',
     'news.pageDesc': 'Последние новости, академические лекции и важные события CMSC',
@@ -1278,6 +1305,15 @@ export const translations = {
     'campus.facilitiesDesc': 'First-class facilities providing comprehensive support for learning and living',
     'campus.accommodationTitle': 'Housing & Dining',
     'campus.accommodationDesc': 'Comfortable living environment that feels like home',
+
+    // Categories
+    'campus.categoryTraditional': 'Traditional Events',
+    'campus.categoryCultural': 'Cultural Events',
+    'campus.categorySports': 'Sports Events',
+    'campus.categoryAcademic': 'Academic Competitions',
+    'campus.categoryVolunteer': 'Volunteer Service',
+    'campus.categoryArts': 'Arts & Culture',
+    'campus.noActivities': 'No activities',
 
     // ── News ──
     'news.pageTitle': 'News',

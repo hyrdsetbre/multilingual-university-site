@@ -79,7 +79,7 @@ export default function RelatedNewsSection({ currentNewsId }: RelatedNewsSection
             >
               <Link to={`/news/${item.id}`} className="group block">
                 <Card className="overflow-hidden h-full transition-shadow hover:shadow-md">
-                  {item.coverImage && (
+                  {item.coverImage && item.coverImage !== '' && (
                     <div className="aspect-video overflow-hidden">
                       <Image
                         src={item.coverImage}

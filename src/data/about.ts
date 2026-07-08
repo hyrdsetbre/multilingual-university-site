@@ -110,21 +110,21 @@ const LEADERS_ZH: ILeader[] = [
     id: '1',
     name: 'Taaha al Safar',
     title: '校长 / 教授',
-    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80',
     bio: 'Taaha al Safar 教授，医学博士，博士生导师。拥有超过25年的医学教育与临床经验，曾在多所国际知名医学院校担任领导职务。主要研究方向为心血管疾病与公共卫生管理。'
   },
   {
     id: '2',
     name: "Mu'taz el Abdi",
     title: '副校长 / 教授',
-    imageUrl: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80',
     bio: "Mu'taz el Abdi 教授，内科学专家，主管教学工作。在中东和中亚地区拥有丰富的临床教学经验，专注于心血管疾病的诊断与治疗研究。"
   },
   {
     id: '3',
     name: 'Saara al Faris',
     title: '副校长 / 教授',
-    imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80',
     bio: 'Saara al Faris 教授，药剂学专家，主管科研与国际合作。在药物研发与临床药学领域有深厚造诣，推动学院与国际医药机构的深度合作。'
   }
 ];
@@ -132,49 +132,49 @@ const LEADERS_ZH: ILeader[] = [
 const GALLERY_ZH: IGalleryItem[] = [
   {
     id: '1',
-    imageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80',
     caption: '主教学楼',
     category: 'teaching'
   },
   {
     id: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1524177661238-45e769e3a6eb?w=800&q=80',
     caption: '医学图书馆',
     category: 'library'
   },
   {
     id: '3',
-    imageUrl: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80',
     caption: '体育场',
     category: 'sports'
   },
   {
     id: '4',
-    imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1579684273539-589a09b8cfd3?w=800&q=80',
     caption: '科研实验室',
     category: 'lab'
   },
   {
     id: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&q=80',
     caption: '校园全景',
     category: 'campus'
   },
   {
     id: '6',
-    imageUrl: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1511818900358-5380b22d49a5?w=800&q=80',
     caption: '学术报告厅',
     category: 'auditorium'
   },
   {
     id: '7',
-    imageUrl: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80',
     caption: '校园林荫道',
     category: 'road'
   },
   {
     id: '8',
-    imageUrl: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80',
     caption: '学生公寓',
     category: 'dorm'
   }
@@ -252,21 +252,21 @@ const LEADERS_EN: ILeader[] = [
     id: '1',
     name: 'Taaha al Safar',
     title: 'Rector / Professor',
-    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80',
     bio: 'Professor Taaha al Safar, MD, PhD supervisor. With over 25 years of medical education and clinical experience, he has held leadership positions at multiple internationally renowned medical schools. Research focus: cardiovascular diseases and public health management.'
   },
   {
     id: '2',
     name: "Mu'taz el Abdi",
     title: 'Vice Rector / Professor',
-    imageUrl: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80',
     bio: "Professor Mu'taz el Abdi, internal medicine specialist, overseeing academic affairs. With extensive clinical teaching experience in the Middle East and Central Asia, focusing on cardiovascular disease diagnosis and treatment research."
   },
   {
     id: '3',
     name: 'Saara al Faris',
     title: 'Vice Rector / Professor',
-    imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80',
     bio: 'Professor Saara al Faris, pharmaceutical sciences expert, overseeing research and international cooperation. With deep expertise in drug development and clinical pharmacy, driving deep partnerships with international pharmaceutical institutions.'
   }
 ];
@@ -274,49 +274,49 @@ const LEADERS_EN: ILeader[] = [
 const GALLERY_EN: IGalleryItem[] = [
   {
     id: '1',
-    imageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80',
     caption: 'Main Academic Building',
     category: 'teaching'
   },
   {
     id: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1524177661238-45e769e3a6eb?w=800&q=80',
     caption: 'Medical Library',
     category: 'library'
   },
   {
     id: '3',
-    imageUrl: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80',
     caption: 'Sports Stadium',
     category: 'sports'
   },
   {
     id: '4',
-    imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1579684273539-589a09b8cfd3?w=800&q=80',
     caption: 'Research Laboratory',
     category: 'lab'
   },
   {
     id: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&q=80',
     caption: 'Campus Panorama',
     category: 'campus'
   },
   {
     id: '6',
-    imageUrl: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1511818900358-5380b22d49a5?w=800&q=80',
     caption: 'Academic Auditorium',
     category: 'auditorium'
   },
   {
     id: '7',
-    imageUrl: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80',
     caption: 'Campus Boulevard',
     category: 'road'
   },
   {
     id: '8',
-    imageUrl: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80',
     caption: 'Student Dormitory',
     category: 'dorm'
   }
@@ -394,21 +394,21 @@ const LEADERS_KY: ILeader[] = [
     id: '1',
     name: 'Taaha al Safar',
     title: 'Ректор / Профессор',
-    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80',
     bio: 'Профессор Тааха аль Сафар, медицина илимдору доктору, доктордук диссертация жетекчиси. 25 жылдан ашуун медицина билим берүү жана клиникалык тажрыйбасы бар.'
   },
   {
     id: '2',
     name: "Mu'taz el Abdi",
     title: 'Ректор орунбасары / Профессор',
-    imageUrl: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80',
     bio: "Профессор Мутаз эл Абди, ички оорулар адисти, окутуу ишин жетектейт. Жүнүндүк Орто Азияда кең клиникалык окутуу тажрыйбасы бар."
   },
   {
     id: '3',
     name: 'Saara al Faris',
     title: 'Ректор орунбасары / Профессор',
-    imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80',
     bio: 'Профессор Саара аль Фарис, фармацевтика адисти, илим-изилдөө жана эл аралык кызматташтырууну жетектейт.'
   }
 ];
@@ -416,49 +416,49 @@ const LEADERS_KY: ILeader[] = [
 const GALLERY_KY: IGalleryItem[] = [
   {
     id: '1',
-    imageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80',
     caption: 'Негизги окуу бинасы',
     category: 'teaching'
   },
   {
     id: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1524177661238-45e769e3a6eb?w=800&q=80',
     caption: 'Медицина китепканасы',
     category: 'library'
   },
   {
     id: '3',
-    imageUrl: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80',
     caption: 'Спорт стадиону',
     category: 'sports'
   },
   {
     id: '4',
-    imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1579684273539-589a09b8cfd3?w=800&q=80',
     caption: 'Илим-изилдөө лабораториясы',
     category: 'lab'
   },
   {
     id: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&q=80',
     caption: 'Кампус панорамасы',
     category: 'campus'
   },
   {
     id: '6',
-    imageUrl: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1511818900358-5380b22d49a5?w=800&q=80',
     caption: 'Академиялык акт залы',
     category: 'auditorium'
   },
   {
     id: '7',
-    imageUrl: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80',
     caption: 'Кампустук бульвар',
     category: 'road'
   },
   {
     id: '8',
-    imageUrl: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80',
     caption: 'Студенттик жатакана',
     category: 'dorm'
   }
@@ -536,21 +536,21 @@ const LEADERS_RU: ILeader[] = [
     id: '1',
     name: 'Taaha al Safar',
     title: 'Ректор / Профессор',
-    imageUrl: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80',
     bio: 'Профессор Тааха аль Сафар, доктор медицинских наук, руководитель докторских диссертаций. Более 25 лет опыта медицинского образования и клинической практики.'
   },
   {
     id: '2',
     name: "Mu'taz el Abdi",
     title: 'Проректор / Профессор',
-    imageUrl: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80',
     bio: "Профессор Мутаз эль Абди, специалист по внутренним болезням, курирует учебную работу. Большой опыт клинического преподавания на Ближнем Востоке и в Центральной Азии."
   },
   {
     id: '3',
     name: 'Saara al Faris',
     title: 'Проректор / Профессор',
-    imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80',
     bio: 'Профессор Саара аль Фарис, специалист по фармацевтическим наукам, курирует научную работу и международное сотрудничество.'
   }
 ];
@@ -558,49 +558,49 @@ const LEADERS_RU: ILeader[] = [
 const GALLERY_RU: IGalleryItem[] = [
   {
     id: '1',
-    imageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80',
     caption: 'Главный учебный корпус',
     category: 'teaching'
   },
   {
     id: '2',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1524177661238-45e769e3a6eb?w=800&q=80',
     caption: 'Медицинская библиотека',
     category: 'library'
   },
   {
     id: '3',
-    imageUrl: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80',
     caption: 'Стадион',
     category: 'sports'
   },
   {
     id: '4',
-    imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1579684273539-589a09b8cfd3?w=800&q=80',
     caption: 'Научная лаборатория',
     category: 'lab'
   },
   {
     id: '5',
-    imageUrl: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&q=80',
     caption: 'Панорама кампуса',
     category: 'campus'
   },
   {
     id: '6',
-    imageUrl: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1511818900358-5380b22d49a5?w=800&q=80',
     caption: 'Академическая аудитория',
     category: 'auditorium'
   },
   {
     id: '7',
-    imageUrl: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80',
     caption: 'Кампусный бульвар',
     category: 'road'
   },
   {
     id: '8',
-    imageUrl: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80',
     caption: 'Студенческое общежитие',
     category: 'dorm'
   }
