@@ -55,6 +55,7 @@ export const translations = {
     'nav.news': '新闻动态',
     'nav.contact': '联系我们',
     'nav.language': '语言',
+    'nav.schoolEmail': '学校邮箱',
 
     // ── 学校品牌 ──
     'brand.fullName': '中央国际医学院',
@@ -402,6 +403,7 @@ export const translations = {
     'nav.news': 'Жаңылыктар',
     'nav.contact': 'Байланыш',
     'nav.language': 'Тил',
+    'nav.schoolEmail': 'Мектеп почтасы',
 
     // ── Бренд ──
     'brand.fullName': 'Централдык Эл аралык Медицина Колледжи',
@@ -749,6 +751,7 @@ export const translations = {
     'nav.news': 'Новости',
     'nav.contact': 'Контакты',
     'nav.language': 'Язык',
+    'nav.schoolEmail': 'Почта института',
 
     // ── Бренд ──
     'brand.fullName': 'Центральный Международный Медицинский Колледж',
@@ -1096,6 +1099,7 @@ export const translations = {
     'nav.news': 'News',
     'nav.contact': 'Contact',
     'nav.language': 'Language',
+    'nav.schoolEmail': 'School Email',
 
     // ── Brand ──
     'brand.fullName': 'Central International Medical College',

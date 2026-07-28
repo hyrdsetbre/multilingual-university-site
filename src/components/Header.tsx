@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
-import { Menu } from 'lucide-react';
+import { NavLink, Link } from 'react-router-dom';
+import { Menu, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
@@ -14,6 +14,9 @@ import LanguageSwitcher from '@/i18n/LanguageSwitcher';
 export default function Header() {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
+
+  // 邮箱链接：从环境变量读取，默认使用 mailto:info@cmsc.edu.kg
+  const mailUrl = import.meta.env.VITE_MAIL_URL || 'mailto:info@cmsc.edu.kg';
 
   const NAV_ITEMS = [
     { label: t('nav.home'), path: '/' },
@@ -62,6 +65,17 @@ export default function Header() {
               {item.label}
             </NavLink>
           ))}
+          {/* 学校邮箱链接 */}
+          <a
+            href={mailUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-3 py-2 rounded-md text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent transition-colors flex items-center gap-1.5"
+            title={t('nav.schoolEmail')}
+          >
+            <Mail className="size-4" />
+            <span>{t('nav.schoolEmail')}</span>
+          </a>
         </nav>
 
         {/* Right side: LanguageSwitcher + Mobile trigger */}
@@ -94,6 +108,18 @@ export default function Header() {
                     </NavLink>
                   </SheetClose>
                 ))}
+                {/* 学校邮箱链接（移动端） */}
+                <SheetClose asChild>
+                  <a
+                    href={mailUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 px-3 py-3 rounded-md text-base font-medium text-foreground hover:bg-accent transition-colors"
+                  >
+                    <Mail className="size-5" />
+                    <span>{t('nav.schoolEmail')}</span>
+                  </a>
+                </SheetClose>
               </nav>
             </SheetContent>
           </Sheet>
