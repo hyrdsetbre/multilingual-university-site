@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Menu, Mail } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
@@ -70,11 +70,9 @@ export default function Header() {
             href={mailUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-3 py-2 rounded-md text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent transition-colors flex items-center gap-1.5"
-            title={t('nav.schoolEmail')}
+            className="px-3 py-2 rounded-md text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-accent transition-colors"
           >
-            <Mail className="size-4" />
-            <span>{t('nav.schoolEmail')}</span>
+            {t('nav.schoolEmail')}
           </a>
         </nav>
 
@@ -114,10 +112,9 @@ export default function Header() {
                     href={mailUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-3 px-3 py-3 rounded-md text-base font-medium text-foreground hover:bg-accent transition-colors"
+                    className="flex items-center px-3 py-3 rounded-md text-base font-medium text-foreground hover:bg-accent transition-colors"
                   >
-                    <Mail className="size-5" />
-                    <span>{t('nav.schoolEmail')}</span>
+                    {t('nav.schoolEmail')}
                   </a>
                 </SheetClose>
               </nav>
