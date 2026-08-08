@@ -15,7 +15,7 @@ export const LANGUAGES: LanguageOption[] = [
   { code: 'en', label: 'English', nativeLabel: 'English' },
 ];
 
-export const DEFAULT_LANGUAGE: Language = 'ky';
+export const DEFAULT_LANGUAGE: Language = 'zh';
 
 export type TranslationKey = keyof typeof translations.zh;
 
@@ -700,7 +700,7 @@ export const translations = {
     'footer.socialMedia': 'Бизди ээрчиңиз',
     'footer.copyright': '© {year} Централдык Эл аралык Медицина Колледжи. Бардык укуктар корголгон.',
     'footer.allRightsReserved': 'Бардык укуктар корголгон',
-    'footer.psb': '教育部批准文号：№12345',
+    'footer.psb': 'Билим берүү министрлигинин уруксаттоо номери: №12345',
     'footer.followUs': 'Бизди ээрчиңиз',
     'social.discord': 'Discord коомдук',
     'social.telegram': 'Telegram каналы',
@@ -708,7 +708,7 @@ export const translations = {
     'social.instagram': 'Instagram',
     'social.facebook': 'Facebook баракчасы',
     'social.youtube': 'YouTube каналы',
-    'footer.icp': '卫生部许可证：№67890',
+    'footer.icp': 'Саламаттык сактоо министрлигинин лицензиясы: №67890',
 
     // ── 404 ──
     'notFound.title': 'Бет табылган жок',
@@ -1048,7 +1048,7 @@ export const translations = {
     'footer.socialMedia': 'Мы в соцсетях',
     'footer.copyright': '© {year} Центральный Международный Медицинский Колледж. Все права защищены.',
     'footer.allRightsReserved': 'Все права защищены',
-    'footer.psb': '教育部批准文号：№12345',
+    'footer.psb': 'Номер разрешения Министерства образования: №12345',
     'footer.followUs': 'Мы в соцсетях',
     'social.discord': 'Discord сообщество',
     'social.telegram': 'Telegram канал',
@@ -1056,7 +1056,7 @@ export const translations = {
     'social.instagram': 'Instagram',
     'social.facebook': 'Facebook страница',
     'social.youtube': 'YouTube канал',
-    'footer.icp': '卫生部许可证：№67890',
+    'footer.icp': 'Лицензия Министерства здравоохранения: №67890',
 
     // ── 404 ──
     'notFound.title': 'Страница не найдена',
@@ -1396,7 +1396,7 @@ export const translations = {
     'footer.socialMedia': 'Follow Us',
     'footer.copyright': '© {year} Central International Medical College. All rights reserved.',
     'footer.allRightsReserved': 'All rights reserved',
-    'footer.psb': '教育部批准文号：№12345',
+    'footer.psb': 'Ministry of Education Approval No.: №12345',
     'footer.followUs': 'Follow Us',
     'social.discord': 'Discord Community',
     'social.telegram': 'Telegram Channel',
@@ -1404,7 +1404,7 @@ export const translations = {
     'social.instagram': 'Instagram',
     'social.facebook': 'Facebook Page',
     'social.youtube': 'YouTube Channel',
-    'footer.icp': '卫生部许可证：№67890',
+    'footer.icp': 'Ministry of Health License: №67890',
 
     // ── 404 ──
     'notFound.title': 'Page Not Found',

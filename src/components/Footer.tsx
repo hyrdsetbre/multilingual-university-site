@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, BadgeCheck } from 'lucide-react';
 import { useTranslation } from '@/i18n/I18nContext';
 
 const QUICK_LINK_KEYS = [
@@ -113,8 +113,17 @@ export default function Footer() {
               <p>© {new Date().getFullYear()} {t('brand.fullName')}</p>
               <p>{t('brand.englishName')}</p>
               <p>{t('footer.allRightsReserved')}</p>
-              <p className="mt-3">{t('footer.icp')}</p>
-              <p>{t('footer.psb')}</p>
+            </div>
+            {/* 许可证信息 */}
+            <div className="mt-4 pt-4 border-t border-background/10 space-y-2">
+              <div className="flex items-start gap-2">
+                <BadgeCheck className="size-4 mt-0.5 shrink-0 text-background/40" />
+                <span className="text-xs text-background/60">{t('footer.icp')}</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <BadgeCheck className="size-4 mt-0.5 shrink-0 text-background/40" />
+                <span className="text-xs text-background/60">{t('footer.psb')}</span>
+              </div>
             </div>
           </div>
         </div>
